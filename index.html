@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <section id="home">
+        <div class="container">
+            <div class="name">
+                <h1>FitHub</h1>
+            </div>
+            <div class="items">
+                <a href="#home" class="nav_items">Home</a>
+                <a href="#about" class="nav_items">About</a>
+                <a href="#facilities" class="nav_items">Facilities</a>
+                <a href="#services" class="nav_items">Services</a>
+                <a href="#membership" class="nav_items">Membership</a>
+                <a href="#contact" class="nav_items">Contact</a>
+            </div>
+        </div>
+        <!-- home -->
+
+        <div class="home">
+            <h1>STAY STRONG.</h1>
+            <h3>ACHIEVE YOUR FITNESS GOALS </h3><br>
+            <button onclick="document.getElementById('membership').scrollIntoView({behavior: 'smooth'})">JOIN
+                NOW</button>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="about_left">
+            <h1>ABOUT US</h1>
+            <h3>Transform Your Body, Transform Your Life.</h3>
+            <p>Our gym is a place where fitness meets motivation. We provide modern equipment, professional trainers,
+                and a friendly environment to help you achieve your health and fitness goals. Whether you want to build
+                strength, lose weight, or stay active, we are here to support your fitness journey.</p>
+            <p id="moreText" style="display: none;">
+                We also offer group classes, personalized training programs, nutrition guidance, and ongoing support.
+                Join our community and experience a motivating and welcoming environment for all fitness levels.
+            </p>
+
+            <button id="learnMoreBtn">LEARN MORE</button>
+        </div>
+        <div class="about_right">
+            <img src="./images/about.jpg" alt="">
+        </div>
+    </section>
+    <section class="facilitation" id="facilities">
+        <h1>FACILITIES</h1>
+        <div class="card-slider">
+            <button class="prev" type="button">&#10094;</button>
+            <div class="cards-wrapper">
+                <div class="card">
+                    <img src="./images/modern_equipment .jpg" alt="Card 1">
+                    <h3>Modern Equipment </h3>
+                    <p>High-quality machines for effective daily workouts.</p>
+                </div>
+                <div class="card">
+                    <img src="./images/Personal_Training.jpg" alt="Card 1">
+                    <h3>Personal Training</h3>
+                    <p>Expert trainers guide your fitness journey.</p>
+                </div>
+                <div class="card">
+                    <img src="./images/Cardio_Area.jpg" alt="Card 1">
+                    <h3>Cardio Area</h3>
+                    <p>Dedicated space for cardio and endurance.</p>
+                </div>
+                <div class="card">
+                    <img src="./images/Clean_Environment.webp" alt="Card 2">
+                    <h3>Clean Environment</h3>
+                    <p>Clean and hygienic workout environment always.</p>
+                </div>
+                <div class="card">
+                    <img src="./images/Locker_Rooms.png" alt="Card 3">
+                    <h3>Locker Rooms</h3>
+                    <p>Secure lockers for personal belongings storage.</p>
+                </div>
+            </div>
+            <button class="next" type="button">&#10095;</button>
+        </div>
+    </section>
+    <section class="services" id="services">
+        <h1>SERVICES</h1>
+
+        <div class="service-row">
+
+            <div class="service">
+                <i class="fa-solid fa-dumbbell fa-2x"></i>
+                <div class="service-info">
+                    <h3>Personal Training</h3>
+                    <p>Expert trainers guide your workouts.</p>
+                </div>
+            </div>
+
+            <div class="service">
+                <i class="fa-solid fa-heart-pulse fa-2x"></i>
+                <div class="service-info">
+                    <h3>Cardio Zone</h3>
+                    <p>Dedicated cardio machines for stamina.</p>
+                </div>
+            </div>
+
+            <div class="service">
+                <i class="fa-solid fa-person-running fa-2x"></i>
+                <div class="service-info">
+                    <h3>Weight Training</h3>
+                    <p>Full gym equipment for strength.</p>
+                </div>
+            </div>
+
+            <div class="service">
+                <i class="fa-solid fa-users fa-2x"></i>
+                <div class="service-info">
+                    <h3>GrouFp Classes</h3>
+                    <p>Yoga, Zumba, HIIT, and more.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="membership" id="membership">
+        <h1>MEMBERSHIP PLANS</h1>
+
+        <div class="plans">
+            <div class="card">
+                <h2>Free</h2>
+                <h1>$0</h1>
+                <p>✔️ Gym tour</p>
+                <p>✔️ Basic equipment</p>
+                <button class="join-btn" data-plan="Free" data-price="0">Start Free</button>
+            </div>
+
+            <div class="card">
+                <h2>Basic</h2>
+                <h1>$20</h1>
+                <p>✔️ Gym access </p>
+                <p>✔️ Cardio area </p>
+                <p>✔️ Locker </p>
+                <button class="join-btn" data-plan="Basic" data-price="20">Join Now</button>
+            </div>
+
+            <div class="card">
+                <h2>Standard</h2>
+                <h1>$40</h1>
+                <p>✔️ Gym access </p>
+                <p>✔️ Cardio </p>
+                <p>✔️ Locker </p>
+                <button class="join-btn" data-plan="Standard" data-price="40">Join Now</button>
+            </div>
+
+            <div class="card">
+                <h2>Premium</h2>
+                <h1>$60</h1>
+                <p>✔️ All facilities</p>
+                <p>✔️ Personal trainer</p>
+                <button class="join-btn" data-plan="Premium" data-price="60">Join Now</button>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <h1>GET IN TOUCH</h1>
+        <div class="contact-form">
+            <form>
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" id="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" id="message" required></textarea>
+                </div>
+
+                <button class="submit-btn">Send Message</button>
+            </form>
+        </div>
+
+        </div>
+    </section>
+    <footer class="footer">
+        <p>Made with ❤️ by Anfal Tanveer</p>
+        <p>© 2025 All rights reserved.</p>
+    </footer>
+    <script src="./index.js"></script>
+</body>
+
+</html>
