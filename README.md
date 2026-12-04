@@ -63,3 +63,9 @@ The footer is placed at the bottom of the website and includes social media icon
 ### **10. Animations & Responsiveness**
 
 I used CSS animations and JavaScript to add smooth transitions and interactive effects. The website is fully responsive, meaning it works perfectly on mobile, tablet, and desktop screens.
+
+
+### **11. Deployed Link**
+https://anfaltanveer25.github.io/Gym_Website/
+
+
